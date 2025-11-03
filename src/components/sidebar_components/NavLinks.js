@@ -60,7 +60,7 @@ export default function NavLinks() {
       <button className="text-md mt-2 w-[18rem] border-slate-100 border-opacity-10 border-[24px] h-10 rounded-full flex items-center justify-center">
         <a
           className="underline opacity-60"
-          href="https://drive.google.com/file/d/1EEKHDRTc1P_-dsd-qvKkBz6dDyf-9mIY/view?usp=sharing"
+          href="https://drive.google.com/file/d/129PrMupuBzoDoAwTkQfNTHEtrcUISilI/view?usp=sharing"
           target="_blank"
           rel="noreferrer"
         >
